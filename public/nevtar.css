@@ -1,0 +1,177 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: white;
+    color: #222;
+    font: 16px/1.5 system-ui, sans-serif;
+}
+
+.wrap {
+    width: calc(100% - 32px);
+    max-width: 860px;
+    margin-inline: auto;
+}
+
+a {
+    color: #235d43;
+}
+
+:focus-visible {
+    outline: 2px solid #235d43;
+    outline-offset: 3px;
+}
+
+.skip:not(:focus) {
+    position: absolute;
+    clip-path: inset(50%);
+}
+
+.masthead,
+.intro {
+    border-bottom: 1px solid #ddd;
+}
+
+.masthead-inner,
+.results-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.masthead-inner,
+.footer {
+    padding-block: 14px;
+}
+
+.brand {
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.brand span,
+.letter {
+    display: none;
+}
+
+.intro-inner,
+.results,
+.detail {
+    padding-block: 24px;
+}
+
+h1,
+h2 {
+    margin: 0 0 12px;
+}
+
+label {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.search {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    max-width: 480px;
+}
+
+input,
+button {
+    padding: 8px 12px;
+    min-height: 44px;
+    font: inherit;
+    border: 1px solid #aaa;
+}
+
+input {
+    flex: 1 1 180px;
+    min-width: 0;
+}
+
+button {
+    border-color: #235d43;
+    background: #235d43;
+    color: white;
+    cursor: pointer;
+}
+
+.name-grid,
+.days {
+    margin: 12px 0;
+    padding: 0;
+    list-style: none;
+}
+
+.name-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+    gap: 8px;
+}
+
+.name-link {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 10px 12px;
+    border: 1px solid #ddd;
+    text-decoration: none;
+}
+
+.name-link:hover {
+    border-color: #235d43;
+}
+
+.name-link small {
+    display: block;
+    color: #555;
+}
+
+.pagination {
+    display: flex;
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.detail > section + section {
+    margin-top: 24px;
+}
+
+.description {
+    white-space: pre-line;
+}
+
+.days li {
+    padding-block: 6px;
+    border-bottom: 1px solid #ddd;
+}
+
+.days span {
+    margin-left: 8px;
+    color: #555;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+thead {
+    background: #f3f5f3;
+}
+
+.footer {
+    border-top: 1px solid #ddd;
+}
